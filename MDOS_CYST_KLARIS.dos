@@ -1,0 +1,13 @@
+REM MDOS CYST KLARIS / MAIN-ONLY INSPECTION
+mdos klaris
+presume 2
+gnu velop
+mdot epoch through
+md sas through
+klaris check
+klaris report
+klaris verify
+dot predot
+irunit wait
+bevelop
+exit

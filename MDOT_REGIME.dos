@@ -1,0 +1,18 @@
+REM MDOT REGIME / STEP AND RESUME
+mdot regime
+presume 2
+gnu velop
+mdot regime
+mdot step
+mdot regime
+mdot step
+mdot regime
+mdot resume
+mdot regime
+mdot resume
+mdot verify
+dot predot
+irunit wait
+bevelop
+check menu
+exit
