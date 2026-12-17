@@ -1,0 +1,9 @@
+REM MDOT TARGET TESSELLATION / MAIN ONLY
+presume 2
+gnu velop
+mdot bevelow presume
+corrough thorough
+mdot tessellate
+mdot tess verify
+toscet conclude
+exit
